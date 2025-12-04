@@ -9,4 +9,4 @@ function Button({ children, onClick, variant="first"}) {
 }
 
 // позволяет использовать этот компонент в других файлах
-export default Button; 
+export default Button;
